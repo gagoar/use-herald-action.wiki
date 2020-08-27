@@ -25,7 +25,7 @@
     privateKey: ${{ secrets.GITHUB_PRIVATE_KEY }}
 - uses: actions/checkout@master
 - name: Apply herald rules
-  uses: gagoar/use-herald-action@v1.4.0
+  uses: gagoar/use-herald-action@v2.0.0
   with:
     GITHUB_TOKEN: ${{ steps.auth.outputs.token }}
     rulesLocation: herald_rules/*.json
