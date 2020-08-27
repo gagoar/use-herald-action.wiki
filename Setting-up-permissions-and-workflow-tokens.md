@@ -2,6 +2,8 @@
 
 ## Context
 
+### What problems do we need to solve?
+
 ### What is a GitHub App?
 
 ## Steps
