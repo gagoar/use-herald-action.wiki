@@ -25,3 +25,17 @@ You can also add a [modifier](https://docs.github.com/en/github/managing-your-wo
 
 ....
 ```
+
+## Validate `Description` title is present
+
+Every PR's description requires a Description. The markdown is already provided when the PR is created.
+
+``` md
+
+## Description
+
+<!--- Describe your changes in detail -->
+This is a useful Description of the changes 
+
+....
+```
